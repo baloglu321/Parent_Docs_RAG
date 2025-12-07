@@ -59,7 +59,7 @@ graph TB
 
 ### Prerequisites
 
-- Python 3.8+
+- Python 3.11+
 - Docker and Docker Compose
 - CUDA-capable GPU (recommended for LLM)
 
